@@ -1,0 +1,47 @@
+body{
+	margin:0%;
+	box-sizing:border-box;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+    font-variation-settings:
+    "wdth" 100;
+}
+
+header{
+	padding:1%;
+	width:3%;
+	position:fixed;
+	z-index:10;
+	top:0%;
+	left:0%;
+	border-right:1px solid #D2D2CC;
+}
+
+.inline{
+	display:inline-block;
+}
+
+.logo{
+	width:90%;
+	border-radius:50px;
+	margin:20% 0% 0% 6%
+}
+
+body header div{
+	font-size:30px;
+	margin:80% 0% 0% 18%;
+}
+
+.mar{
+	font-size:30px;
+	margin:450% 0% 20% 18%;	
+}
+
+.div{
+	background-color:red;
+	width:100%;
+	padding:1%;
+}
+
